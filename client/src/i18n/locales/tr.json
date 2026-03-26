@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "getQuote": "TEKLİF AL",
+    "home": "Anasayfa",
+    "contact": "İletişim",
+    "references": "Referanslar",
+    "downloads": "İndirme Merkezi",
+    "products": "Ürünler"
+  },
+  "hero": {
+    "explore": "KEŞFET",
+    "getQuote": "TEKLİF AL",
+    "demoRequest": "DEMO İSTE"
+  },
+  "cta": {
+    "btn": "Detaylı Bilgi Al"
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır.",
+    "phone": "Telefon",
+    "email": "E-posta",
+    "address": "Adres"
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Her türlü soru ve talebiniz için bizimle iletişime geçebilirsiniz."
+  },
+  "products": {
+    "title": "Ürünler",
+    "subtitle": "Tüm yazılım ürünlerimizi inceleyin",
+    "noProduct": "Henüz ürün eklenmemiş.",
+    "details": "İncele"
+  },
+  "downloads": {
+    "title": "İndirme Merkezi",
+    "subtitle": "Toya Yazılım ürünlerini buradan indirebilirsiniz",
+    "noItem": "Henüz indirilebilir dosya eklenmemiş.",
+    "btn": "İndir"
+  },
+  "references": {
+    "title": "Referanslarımız",
+    "subtitle": "Güvenilir iş ortaklarımız ve birlikte gerçekleştirdiğimiz projeler",
+    "noItem": "Henüz referans eklenmemiş."
+  },
+  "common": {
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "add": "Ekle",
+    "loading": "Yükleniyor...",
+    "pageNotFound": "Sayfa Bulunamadı"
+  }
+}

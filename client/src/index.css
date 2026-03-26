@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #f97316;
+  --color-secondary: #0a2540;
+  --color-accent: #0d3b6e;
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-text: #1a1a2e;
+  --color-text-muted: #64748b;
+
+  --font-family: 'Inter', sans-serif;
+  --font-family-heading: 'Inter', sans-serif;
+  --font-size-base: 16px;
+  --line-height: 1.6;
+
+  --section-padding-y: 80px;
+  --card-border-radius: 16px;
+  --btn-border-radius: 8px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height);
+  margin: 0;
+  padding: 0;
+  color: var(--color-text);
+  background-color: var(--color-background);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-heading);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Swiper */
+.swiper-pagination-bullet-active { background: var(--color-primary) !important; }
+.swiper-button-next, .swiper-button-prev { color: #fff !important; }
+
+/* Theme-aware utility classes */
+.btn-primary {
+  background-color: var(--color-primary);
+  border-radius: var(--btn-border-radius);
+  color: #fff;
+  transition: opacity .2s;
+}
+.btn-primary:hover { opacity: 0.9; }
+
+.btn-secondary {
+  background-color: var(--color-secondary);
+  border-radius: var(--btn-border-radius);
+  color: #fff;
+  transition: opacity .2s;
+}
+
+.card-surface {
+  background-color: var(--color-surface);
+  border-radius: var(--card-border-radius);
+}
+
+.section-bg { background-color: var(--color-background); }
+
+/* RTL support for Arabic */
+[dir="rtl"] body,
+[dir="rtl"] * {
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+}
+
+[dir="rtl"] .flex {
+  direction: rtl;
+}
+
+[dir="rtl"] nav {
+  direction: rtl;
+}
+
+/* Dropdown RTL fix */
+[dir="rtl"] .absolute.left-0 {
+  left: auto;
+  right: 0;
+}
+
+[dir="rtl"] .absolute.right-0 {
+  right: auto;
+  left: 0;
+}
+

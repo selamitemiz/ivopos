@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: ivopos
+    runtime: node
+    rootDir: .
+    buildCommand: npm run build && cd server && npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLIENT_URL
+        value: https://www.ivopos.com
+    disk:
+      name: ivopos-data
+      mountPath: /opt/render/project/src/server/db
+      sizeGB: 1

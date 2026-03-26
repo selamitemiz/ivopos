@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "getQuote": "GET QUOTE",
+    "home": "Home",
+    "contact": "Contact",
+    "references": "References",
+    "downloads": "Downloads",
+    "products": "Products"
+  },
+  "hero": {
+    "explore": "EXPLORE",
+    "getQuote": "GET QUOTE",
+    "demoRequest": "REQUEST DEMO"
+  },
+  "cta": {
+    "btn": "Get Detailed Info"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Feel free to contact us for any questions or requests."
+  },
+  "products": {
+    "title": "Products",
+    "subtitle": "Explore all our software products",
+    "noProduct": "No products added yet.",
+    "details": "View"
+  },
+  "downloads": {
+    "title": "Download Center",
+    "subtitle": "Download Toya Software products here",
+    "noItem": "No downloadable files added yet.",
+    "btn": "Download"
+  },
+  "references": {
+    "title": "Our References",
+    "subtitle": "Our trusted business partners and projects we have completed together",
+    "noItem": "No references added yet."
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "loading": "Loading...",
+    "pageNotFound": "Page Not Found"
+  }
+}
